@@ -11,7 +11,7 @@ description: Cần bán nhà vườn nghỉ dưỡng trên Tổng diện tích 5
   nhà, kết nối thuận tiện với Tỉnh lộ 725 đem đến cho gia đình không gian sống
   xanh, nghỉ dưỡng cuối tuần hoặc tích lũy tài sản lâu dài.Vị trí ngay tại khu
   dân cư Mê Linh - Nam Ban, cách chợ đêm trung tâm Đà Lạt chỉ 19km.
-image: /assets/images/1796184082761_211711693051524901_g9057141564626422116_ac500ccbf9f4dfd19ed731b90ff41515.jpg
+image: /assets/images/imliy6bpxxgys.png
 address: Mê Linh - Nam Ban - Lâm Hà
 area: 500,5m²
 residentialArea: 100m²
