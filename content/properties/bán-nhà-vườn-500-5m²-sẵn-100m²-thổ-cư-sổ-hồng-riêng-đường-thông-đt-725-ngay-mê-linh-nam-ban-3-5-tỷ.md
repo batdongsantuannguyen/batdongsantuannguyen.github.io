@@ -68,7 +68,7 @@ content: >-
   ***[Xem thêm thông tin các vị trí Nhà bán tại đây.](https://batdongsantuannguyen.github.io/bat-dong-san/nha/)***
 
 
-  ***[Xem thêm thông tin các vị trí Bất Động Sản mơi nhất tại đây.](https://www.youtube.com/@tuannguyenbatdongsan)***
+  ***[Xem thêm thông tin các vị trí Bất Động Sản mơi nhất tại đây.](https://www.youtube.com/@tuannguyenbatdongsan/videos)***
 highlights: |-
   Tổng khuôn viên 500,5m² , sẵn 100m² thổ cư
   Nhà kiên cố, nội thất cơ bản, mua có thể sử dụng ngay
