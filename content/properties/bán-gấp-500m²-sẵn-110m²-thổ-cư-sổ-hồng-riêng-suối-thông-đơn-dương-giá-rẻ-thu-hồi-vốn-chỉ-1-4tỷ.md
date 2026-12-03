@@ -10,7 +10,7 @@ description: Cần bán gấp lô đất đẹp tại khu dân cư Suối Thông
   nở hậu phong thủy, đường xe hơi rộng rãi. Vị trí ngay khu dân cư Suối Thông B
   - Đơn Dương, kết nối trực tiếp Quốc lộ 27. Phù hợp đầu tư, xây nhà vườn nghỉ
   dưỡng hoặc kinh doanh nhà trọ.
-image: /assets/images/c2padefault.jpg
+image: /assets/images/dơn-dương-.jpg
 address: Suối Thông B, Đơn Dương
 area: " 500m²"
 residentialArea: 110m²
