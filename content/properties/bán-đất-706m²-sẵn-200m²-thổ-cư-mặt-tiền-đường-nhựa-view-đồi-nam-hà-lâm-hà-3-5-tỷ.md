@@ -5,7 +5,7 @@ date: 2026-11-15T21:46:00+07:00
 title: "Bán Đất 706m² Sẵn 200m² Thổ Cư| Mặt Tiền Đường Nhựa View Đồi| Nam Hà -
   Lâm Hà| 3,5 Tỷ "
 price: 3,5 tỷ
-image: /assets/images/ảnh-màn-hình-2026-11-15-lúc-09.14.32.png
+image: /assets/images/c2padefault-1-.jpg
 address: Nam Hà - Lâm Hà
 area: 706m²
 residentialArea: 200m²
