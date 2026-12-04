@@ -48,9 +48,9 @@ content: >-
   Giá bán bất động sản: **1tỷ 350 triệu**
 
 
-  :::format align="right" line="1.6"
+  :::format align="center" line="1.6"
 
-  LABIAXD81
+  XÂY DỰNG ĐÀ LẠT - LABIAXD81
 
   :::
 
