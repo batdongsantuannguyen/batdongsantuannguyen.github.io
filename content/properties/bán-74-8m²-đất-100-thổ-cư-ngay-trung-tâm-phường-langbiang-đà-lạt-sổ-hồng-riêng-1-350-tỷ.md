@@ -4,7 +4,7 @@ location: da-lat
 date: 2026-12-04T11:10:00+07:00
 title: "Bán 74,8m² Đất 100% Thổ Cư | Ngay Trung Tâm Phường Langbiang - Đà Lạt|
   Sổ Hồng Riêng| 1,350 tỷ "
-price: 1, 350 tỷ
+price: 1,350 tỷ
 description: Nằm ngay khu trung tâm dân cư, phường Langbiang - Đà Lạt, thửa đất
   diện tích 74,8m², mặt tiền rộng 6,9m, thế đất vuông vức, bằng phẳng, rất thuận
   lợi để xây dựng nhà ở, nhà vườn nghỉ dưỡng hoặc mô hình homestay quy mô nhỏ.
