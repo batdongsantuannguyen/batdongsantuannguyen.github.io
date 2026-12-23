@@ -1,7 +1,7 @@
 ---
 type: dat
 location: da-lat
-date: 2026-12-04T11:10:00+07:00
+date: 2026-12-23T21:49:00+07:00
 title: "Bán 74,8m² Đất 100% Thổ Cư | Ngay Trung Tâm Phường Langbiang - Đà Lạt|
   Sổ Hồng Riêng| 1,350 tỷ "
 price: 1,350 tỷ
