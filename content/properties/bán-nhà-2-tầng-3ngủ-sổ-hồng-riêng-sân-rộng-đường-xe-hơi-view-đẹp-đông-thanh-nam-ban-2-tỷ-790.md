@@ -4,7 +4,7 @@ location: lam-ha
 date: 2026-12-23T16:24:00+07:00
 title: Bán Nhà 2 Tầng, 3Ngủ, Sổ Hồng Riêng, Sân Rộng - Đường Xe Hơi, View Đẹp|
   Đông Thanh-Nam Ban| 2 tỷ 790
-price: 2 tỷ 790
+price: 2,790 tỷ
 description: >+
   Căn nhà 1 trệt, 1lầu nằm trên khuôn viên đất vuông vức 140m², mặt tiền và hậu
   đều rộng 8m, chiều sâu hơn 17m. Nhà xây dựng biệt lập, thiết kế hiện đại, mới
